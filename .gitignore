@@ -43,3 +43,6 @@ next-env.d.ts
 .idea/
 .agent/
 .system_generated/
+
+# Database Backups (keep sensitive DB dumps out of git)
+/backups/
